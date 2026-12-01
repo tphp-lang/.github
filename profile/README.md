@@ -1,35 +1,34 @@
 # tphp-lang
 
-> PHP → C AOT 编译器 · 写 PHP，编译成原生二进制。零运行时，极致性能。
+> TPHP 简洁、快速、安全、编译型。用于开发易于维护的软件
 
 ```php
-// hello.php（<?php 可选）
-class Main {
-    public function main(): void {
-        echo "你好，世界！\n";
-    }
+function main(): void {
+    println( "你好，世界!");
 }
 ```
 
 ```bash
-$ tphp hello.php && ./hello
+$ tphp hello.tp && ./hello
 你好，世界！
 ```
 
 ---
 
-## 为什么选 tphp？
+## 主要特点
 
-- 🚀 **原生性能**：数组操作比传统 PHP 快 18-36 倍，方法调用优化至 0ns
-- 📦 **单文件部署**：编译成一个独立二进制，无需 PHP 运行时
-- 🔧 **230+ 内置函数**：覆盖字符串、数组、JSON、哈希、文件、日期等常用 API
-- 🖥️ **全平台**：Linux / macOS / Windows x86_64 + ARM
+- **简洁**：语法简洁，易于学习，你可以想象它是一个强类型的 PHP 语言
+- **快速**：编译速度快，运行速度快
+- **性能**：性能与 C 相当
+- **安全**：静态类型检查，防止类型错误
+- **编译型**：编译成二进制文件，无需解释器
 
 ## 仓库
 
 | 仓库 | 说明 |
 |------|------|
 | **[tphp](https://github.com/tphp-lang/TinyPHP)** | 核心编译器 |
+| **[vscode-tphp](https://github.com/tphp-lang/vscode-tinyphp)** | VSCode 插件 |
 
 ## 链接
 
